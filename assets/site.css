@@ -38,7 +38,7 @@ a:hover{color:var(--albastru-adanc)}
 @media (max-width:40rem){.nav{display:none}}
 
 h1,h2,h3{font-stretch:112%;letter-spacing:-.018em;line-height:1.08}
-h1{font-size:clamp(2.3rem,5.2vw,3.9rem);font-weight:820}
+h1{font-size:clamp(2.2rem,4.1vw,3.25rem);font-weight:820;text-wrap:balance}
 h2{font-size:clamp(1.75rem,3.2vw,2.45rem);font-weight:780;margin-bottom:.9rem}
 h3{font-size:1.2rem;font-weight:700;letter-spacing:-.005em;line-height:1.25}
 .intro{font-size:1.2rem;color:var(--text-2);max-width:34rem;margin-top:1.25rem}
@@ -48,11 +48,11 @@ h3{font-size:1.2rem;font-weight:700;letter-spacing:-.005em;line-height:1.25}
 .sectiune .intro{margin-top:0;margin-bottom:2.5rem}
 
 .erou{padding:4.5rem 0 4rem}
-.erou .cadru{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:3.5rem;align-items:center}
+.erou .cadru{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:3.5rem;align-items:center}
 @media (max-width:58rem){.erou .cadru{grid-template-columns:1fr;gap:2.5rem}}
 .actiuni{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem;margin-top:2rem}
-.insigna-play{display:inline-block;margin:-.6rem -.75rem}
-.insigna-play img{height:4.35rem;width:auto}
+.insigna-play{display:inline-block}
+.insigna-play img{height:3.5rem;width:auto}
 .nota-mica{font-size:.92rem;color:var(--text-2)}
 
 .schema{background:var(--fond-2);border:1px solid var(--linie);border-radius:.9rem;padding:1.25rem 1.25rem .75rem}
@@ -70,7 +70,7 @@ h3{font-size:1.2rem;font-weight:700;letter-spacing:-.005em;line-height:1.25}
 
 .galerie{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(14rem,17rem);gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.25rem 1.5rem 1.25rem;margin:0 -1.5rem;scrollbar-width:thin}
 .galerie figure{scroll-snap-align:start}
-.galerie img{border-radius:.75rem;aspect-ratio:9/16;object-fit:cover;width:100%;box-shadow:0 1px 0 var(--linie)}
+.galerie img{border-radius:.75rem;width:100%;height:auto}
 
 .circuite{list-style:none;columns:2 22rem;column-gap:3rem}
 .circuite li{break-inside:avoid;display:grid;grid-template-columns:3.1rem 1fr;gap:.25rem 1rem;padding:.95rem 0;border-bottom:1px solid var(--linie)}
