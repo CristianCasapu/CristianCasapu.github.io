@@ -95,7 +95,7 @@ h3{font-size:1.2rem;font-weight:700;letter-spacing:-.005em;line-height:1.25}
 .preturi .da{color:var(--cerneala);font-weight:600}
 .tabel-scroll{overflow-x:auto}
 
-.intrebari{max-width:48rem}
+.intrebari details{max-width:48rem}
 .intrebari details{border-bottom:1px solid var(--linie)}
 .intrebari summary{cursor:pointer;list-style:none;padding:1.15rem 2rem 1.15rem 0;font-weight:650;font-size:1.08rem;position:relative}
 .intrebari summary::-webkit-details-marker{display:none}
